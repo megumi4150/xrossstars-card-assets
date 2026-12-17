@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "1560a360532f58e1b68d",
-  "file": "cards-1560a360532f58e1b68d.json",
-  "sha256": "8d33e6990e8cb67f3fa0d08bd6f2d2d4b46c53dffd68e7accf090f827e2ecbc4",
-  "total": 758,
-  "updated_at": "2026-12-10T18:33:25.996Z",
-  "checked_at": "2026-12-16T14:35:50.148Z",
+  "version": "87702ef567ea323559c1",
+  "file": "cards-87702ef567ea323559c1.json",
+  "sha256": "4566909175a7d538749f9ce1feca76631abf9b9c306c5145c85986697eefd621",
+  "total": 759,
+  "updated_at": "2026-12-17T10:05:08.315Z",
+  "checked_at": "2026-12-17T10:05:08.315Z",
   "review_required": 26
 }
